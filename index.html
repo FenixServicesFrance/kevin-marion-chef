@@ -291,11 +291,11 @@
 #ov{--f:#0b0a09}#ov .pl>div{position:absolute;inset:0;overflow:hidden;background:#0b0a09;will-change:transform}#ov .pl>div::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,6,5,.8),rgba(8,6,5,.12) 60%)}#ov .pl:first-child>div::after{content:none}#ov .ti{position:absolute;z-index:1;left:5vw;bottom:11vh;font:italic 400 clamp(76px,15vw,250px)/1.05 "Bodoni Moda",Didot,serif;letter-spacing:-.02em;color:#fff;text-transform:none}#ov .ti span{padding-right:.14em}
 #ov canvas{z-index:8;pointer-events:none}#ov .pl>div>img{filter:contrast(1.08) saturate(1.12)}#ov .lame{position:absolute;z-index:8;left:50%;top:50%;height:4px;background:linear-gradient(90deg,transparent,#fff 30%,#fff 70%,transparent);box-shadow:0 0 18px 3px #fff,0 0 70px 14px rgba(255,236,200,.65);opacity:0}
 </style>
-<script>/* ouverture : à l'arrivée, une fois par semaine (ou en rechargeant) ; jamais dans un cadre, sur ancre, en retour arrière ou si animations réduites */
+<script>/* ouverture : à l'arrivée, une fois par visite (ou en rechargeant) ; jamais dans un cadre, sur ancre, en retour arrière ou si animations réduites */
 try{(function(){var D=document.documentElement,h=0,nv=(performance.getEntriesByType('navigation')[0]||{}).type,k=navigator.connection||{};try{h=document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
-if(window.top!==window||matchMedia('(prefers-reduced-motion: reduce)').matches||location.hash||nv==='back_forward'||(h&&nv!=='reload')||k.saveData||/2g|3g/.test(k.effectiveType||'')||navigator.webdriver&&!window.__fxTest)return;
-try{if(nv!=='reload'&&Date.now()-(+localStorage.getItem('ouv-vu')||0)<6048e5)return;localStorage.setItem('ouv-vu',Date.now())}catch(e){}
-D.classList.add('ouv');setTimeout(function(){if(!window.__ov){D.classList.remove('ouv');try{localStorage.removeItem('ouv-vu')}catch(e){}}},4000)})()}catch(e){}</script>
+if(window.top!==window||matchMedia('(prefers-reduced-motion: reduce)').matches||location.hash||nv==='back_forward'||(h&&nv!=='reload')||k.saveData||/2g/.test(k.effectiveType||'')||navigator.webdriver&&!window.__fxTest)return;
+try{if(nv!=='reload'&&Date.now()-(+sessionStorage.getItem('ouv-vu')||0)<18e5)return;sessionStorage.setItem('ouv-vu',Date.now())}catch(e){}
+D.classList.add('ouv');setTimeout(function(){if(!window.__ov){D.classList.remove('ouv');try{sessionStorage.removeItem('ouv-vu')}catch(e){}}},4000)})()}catch(e){}</script>
 </head>
 <body>
 <div id="ov"><div aria-hidden="true"><div class="pl"><div></div></div><div class="pl"><div><img fetchpriority="high" src="/images/ouverture-1.v1.webp" alt=""><p class="ti">Créer.</p></div></div><div class="pl"><div><img src="/images/ouverture-2.v1.webp" alt=""><p class="ti">Dresser.</p></div></div><div class="pl"><div><img src="/images/ouverture-3.v1.webp" alt=""><p class="ti">Recevoir.</p></div></div><div class="lame"></div><canvas></canvas></div><button type="button">Passer</button></div><script src="/ouverture.v2.js" async fetchpriority="high"></script>
